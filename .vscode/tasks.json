@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Attendance Tracker",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"attendance_tracker.py"
+			],
+			"group": "build"
+		}
+	]
+}
